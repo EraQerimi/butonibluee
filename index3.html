@@ -1,0 +1,13 @@
+<p>Guess the secret word:</p>
+<input id="guess">
+<button onclick="check()">Check</button>
+
+<script>
+  function check() {
+    var word = document.getElementById('guess').value;
+    // BUG: It accepts "apple" OR anything else!
+    if (word = "apple") { 
+      alert("You win!");
+    }
+  }
+</script>

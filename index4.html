@@ -1,0 +1,9 @@
+<h1 id="text" style="font-size: 100px;">I AM HUGE!</h1>
+<button onclick="shrink()">Make Smaller</button>
+
+<script>
+  function shrink() {
+    // BUG: The number is way too small, it disappears!
+    document.getElementById('text').style.fontSize = "1px";
+  }
+</script>

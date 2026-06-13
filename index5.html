@@ -1,0 +1,11 @@
+<button onclick="pop()">Click for 1 Pop!</button>
+<div id="box"></div>
+
+<script>
+  function pop() {
+    // BUG: It adds 100 emojis instead of 1!
+    for(i=0; i<100; i++) {
+      document.getElementById('box').innerHTML += "💥";
+    }
+  }
+</script>
